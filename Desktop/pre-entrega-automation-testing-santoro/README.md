@@ -1,48 +1,33 @@
-# Pre-Entrega Automation Testing
+# Pre-Entrega Automation Testing - Santoro
 
-## Descripción
+## 📌 Propósito del proyecto
 
-Proyecto de automatización web utilizando Selenium WebDriver y Pytest.
-Se realizan pruebas automatizadas sobre la página SauceDemo.
+Este proyecto automatiza flujos básicos de navegación web utilizando Selenium WebDriver y Python en el sitio:
 
-## Tecnologías utilizadas
+https://www.saucedemo.com
+
+Incluye:
+
+- Login automatizado
+- Verificación del catálogo
+- Agregado de productos al carrito
+- Validaciones funcionales
+
+---
+
+## 🧰 Tecnologías utilizadas
 
 - Python
 - Selenium WebDriver
 - Pytest
-- Git
-- GitHub
+- Pytest-html
+- Git & GitHub
 
-## Estructura del proyecto
+---
 
-tests/
-    test_login.py
+## ⚙️ Instalación
 
-utils/
-    driver_factory.py
-    __init__.py
+Clonar repositorio:
 
-reports/
-    reporte.html
-
-## Casos de prueba incluidos
-
-1. Login válido
-2. Login inválido
-3. Logout
-
-## Instalación
-
-Instalar dependencias:
-
-pip install -r requirements.txt
-
-## Ejecución
-
-Ejecutar pruebas:
-
-python -m pytest -v
-
-Generar reporte HTML:
-
-python -m pytest --html=reports/reporte.html
+```bash
+git clone https://github.com/faruto1975/pre-entrega-automation-testing-santoro.git
